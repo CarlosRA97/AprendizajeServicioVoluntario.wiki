@@ -1,3 +1,3 @@
-Welcome to the AprendizajeServicioVoluntario wiki!
+Bienvenido a la wiki de AprendizajeServicioVoluntario!
 
-[Requisitos Funcionales](./Requisitos-Funcionales)
+[Requisitos Funcionales](./Requisitos-Funcionales#requisitos-funcionales)
