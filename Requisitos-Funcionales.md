@@ -1,8 +1,3 @@
-<!--
-* Wed Mar 04 2020 05:14:45 GMT-0800 (PST)
-* Source doc: https://docs.google.com/open?id=1JyBmelsAdGFRgj7QpYGfamVqp_LJu7c7MAdOwXnYSTE
--->
-
 # Requisitos. Grupo A
 
 
@@ -14,6 +9,8 @@ Un posible acercamiento a la idea del cliente sería una plataforma parecida a J
 
 
 ## Elementos.
+
+
 
 *   Actividades.
     *   Voluntariados.
@@ -44,29 +41,34 @@ Un posible acercamiento a la idea del cliente sería una plataforma parecida a J
 3. Crear una actividad.
 4. Modificar una actividad.
 5. Evaluar la viabilidad una actividad.
-6. Evaluar el estado de una actividad.
+6. Gestionar una actividad.
+7. Modificar el estado de una actividad.
 
-        Publicar, modificar, ...
+        Se cuenta con todos los datos de de la actividad.
 
-7. Evaluar la calidad de una actividad.
-8. Comentar en una actividad.
-9. Solicitar la participación a una actividad.
-10. Retirar la participación de una actividad.
-11. Gestiona la participación de un solicitante en una actividad.
+        Los distintos estados se muestran más adelante en el documento
+
+8. Evaluar la calidad de una actividad.
+
+        Evaluación personal del solicitante hacia la actividad mediante puntuación sesgada.
+
+9. Comentar en una actividad.
+10. Solicitar la participación a una actividad.
+11. Retirar la participación de una actividad.
+12. Gestiona la participación de un solicitante en una actividad.
     1. Evaluación del participante(en caso de que sea necesario).
 
             Informes, ejercicios, ...
 
     2. Aceptación del participante.
     3. Expulsión del participante.
-12. Enviar correos o mensajes privados.
 13. Modificar preferencias del demandante.
 
+        Datos que los demandantes consideran relevantes para gestionar las recomendaciones de actividades o a la hora de evaluar sus solicitudes.
 
-![Caso_de_uso](https://github.com/CarlosRA97/AprendizajeServicioVoluntario/blob/master/uml/casos_de_uso.svg "image_tooltip")
+![casos de uso](https://raw.githubusercontent.com/CarlosRA97/AprendizajeServicioVoluntario/master/uml/casos_de_uso.png)
 
-
-<p style="text-align: center;">Casos de Uso</p>
+Casos de Uso
 
 
 ## Usuarios.
@@ -76,7 +78,7 @@ Cada categoría de usuario dispondrá de una vista específica que cumpla con su
 Los usuarios se dividen en:
 
 
-#### Demandantes:
+### Demandantes:
 
 Son los usuarios que reclaman la participación de una actividad. Estos son pertenecientes a la UMA y deben de acreditarse como:
 
@@ -86,22 +88,22 @@ Son los usuarios que reclaman la participación de una actividad. Estos son pert
 2. PAS: Personal de administración y servicios.
 3. PID: Personal investigador y docente.
 
-Esta diferencia es necesaria porque los PAS y PID además de solicitar actividades podrán gestionarlas y serán los encargados de evaluar a los demandantes de actividades evaluables.
+Esta diferencia es necesaria porque los PAS y PDI además de solicitar actividades podrán gestionarlas y serán los encargados de evaluar a los demandantes de actividades evaluables.
 
 
-#### Administradores:
+### Administradores:
 
-En esta categoría se agrupan a los administradores técnicos o web y a los administradores de actividad (PAS y PID). 
+En esta categoría se agrupan a los administradores técnicos o web y a los administradores de actividad (PAS y PDI). 
 
 Siendo estos últimos los encargados de validar y  gestionar las actividades.
 
 
-#### Ofertantes:
+### Ofertantes:
 
 ONGs, empresas, ayuntamientos, …, Entidades que ofrecen la actividades.
 
 
-### Datos de los usuarios:
+## Datos de los usuarios:
 
 
 
@@ -111,7 +113,7 @@ ONGs, empresas, ayuntamientos, …, Entidades que ofrecen la actividades.
 4. Numero de telefono.
 
 
-#### Datos específicos de los usuarios.
+### Datos específicos de los usuarios.
 
 
 
@@ -125,13 +127,14 @@ ONGs, empresas, ayuntamientos, …, Entidades que ofrecen la actividades.
     4. Información sobre las actividades anteriores.
 
 
-#### Datos específicos de los Ofertantantes.
+### Datos específicos de los Ofertantantes.
 
 
 
 1. Identificador.(Dato que valida la existencia y la veracidad de la entidad)
 2. Localización de la empresa.
 3. Otros métodos de contacto.
+4. Valoración derivada de las actividades
 
 
 ## Actividades.
@@ -155,9 +158,9 @@ Las actividades se pueden convalidadas por créditos de la universidad y la eval
     4. Calendario de la actividad.
 3. Puntuación de la actividad: Puntuacion de los usuarios.
 4. Datos de convalidación:
-    5. Método de convalidación.
-    6. Metodos de evaluacion.
-    7. Requisitos de convalidación.
+    1. Método de convalidación.
+    2. Metodos de evaluacion.
+    3. Requisitos de convalidación.
 5. Requisitos de participación.
 6. Número de plazas.
 
@@ -170,14 +173,13 @@ Las actividades se pueden convalidadas por créditos de la universidad y la eval
 9. Nombre del administrador de la actividad.
 10. Convocatorias anteriores.
 11. Estado de la actividad.
-    8. En trámite.
-    9. Aceptada.
-    10. Denegada.
-    11. Modificada.
-    12. Oculta.
-    13. Publicada.
-    14. Avieta.
-    15. Cerrada.
+    1. En trámite.
+    2. Aceptada.
+    3. Denegada.
+    4. Modificada.
+    5. Oculta.
+    6. Publicada.
+    7. Abierta.
+    8. Cerrada.
 12. Fecha de apertura de las plazas o de publicación.
 13. fecha de ocultamiento.
-
